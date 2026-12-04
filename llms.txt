@@ -1,0 +1,10 @@
+# KhabarManch
+
+Independent directory of Indian and Assam news channels and publishers.
+
+Owner and Manager: P.B. Setu.
+Developer: P.B. Setu.
+
+The directory includes channel profiles, publisher links, regional and language indexes, and a Bivanjit Paul profile feature. External news articles remain on original publisher websites and are credited to the publisher. KhabarManch is not a broadcaster and does not imply endorsement by listed publishers.
+
+Sitemap: https://khabarmanch.pages.dev/sitemap.xml

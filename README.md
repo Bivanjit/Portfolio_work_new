@@ -1,24 +1,18 @@
 # KhabarManch
 
-Independent India and Assam news-network directory.
+Independent directory of Indian and Assam news channels and publishers.
 
-## Current release
-The initial static MVP includes:
-- Searchable channel directory with national/Assam and language filters
-- Channel reference prompts with copy and ChatGPT handoff
-- Pinned channels stored locally in the visitor's browser
-- IST clock and text-size controls
-- Channel dossier view framework, System Architect attribution, About and Link Policy pages
-- Responsive editorial newsroom design
+- 16 channel profiles and 16 publisher-news pages
+- India, Assam & Northeast, Hindi, Assamese and Bengali indexes
+- Detailed Bivanjit Paul profile and achievement features
+- White mobile navigation drawer with background scroll lock
+- Motion transitions with reduced-motion accessibility support
+- Publisher attribution and links to original reporting
+- XML sitemap with 51 real routes and robots.txt
 
-## Important product boundaries
-KhabarManch is an independent directory, not an official broadcaster or government/municipal portal. Listing a network does not imply endorsement or a formal partnership. Channel data and links should be verified before production use.
+Owner & Manager: P.B. Setu
+Developer: P.B. Setu
 
-## Deployment
-Cloudflare Pages is configured to serve the static `index.html` from the repository root. Future pushes to `main` can trigger production deployment.
+KhabarManch is a directory, not a broadcaster. Publisher articles, headlines, images and trademarks remain the property of their owners. This release links to original stories and does not reproduce full articles. Personal achievement details are supplied by Bivanjit Paul and should be supported with primary documents. Media coverage about Bivanjit Paul is not claimed unless an exact publisher article URL is verified.
 
-## Roadmap
-The current release is a public directory MVP. Multi-tenant publisher workspaces, authenticated editorial roles, article drafting/review/publishing, media uploads, audit logs, billing and subscription enforcement require a backend and production Supabase configuration before being represented as live features.
-
-
-KhabarManch static release is deployed through Cloudflare Pages.
+Sitemap: https://khabarmanch.pages.dev/sitemap.xml
