@@ -1,3 +1,6 @@
+# KhabarManch crawler access
 User-agent: *
 Allow: /
-Sitemap: https://khabarmanch.pages.dev/sitemap.xml
+
+# Canonical sitemap index
+Sitemap: https://khabarmanch.bronaxis.in/sitemap-index.xml

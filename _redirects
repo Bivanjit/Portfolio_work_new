@@ -1,1 +1,5 @@
+# Redirect retired profile-only paths to the main directory
+/profile/* / 301
+
+# Single-page route fallback
 /* /index.html 200
