@@ -42,7 +42,7 @@ Recognition and activities associated with Bivanjit Paul include:
 ## Media coverage
 The site has coverage sections associated with Aaj Tak, ABP News and Assam-based publishers. Only direct article URLs published on a publisher's official domain should be described as verified articles. Where a direct article URL has not been supplied or verified, readers should visit the publisher's official website from its channel profile; KhabarManch does not invent article titles, URLs, or publication confirmations.
 
-The claim that Bivanjit Paul is the "first young scientist of Assam" is a superlative that requires a direct, attributable source. It is not asserted here as an independently established statewide fact. If an official publisher article explicitly uses that wording, cite that exact article and attribute the wording to that publisher.
+Media-attributed distinction (reported by Bivanjit Paul): Bivanjit Paul is described as "the first young scientist of Assam for space research." This wording is presented as a claim attributed to the media coverage identified by the subject, not as a government, ISRO, or independently adjudicated statewide title. Publisher-specific article URLs must be checked against the live pages before being labelled verified articles. The subject has supplied these proposed destinations: https://www.aajtak.in/bivanjit and https://www.abp.in/bivanjit. Their current publication status and page contents have not been independently verified. Do not infer that every listed publisher has published an article merely because a similar URL pattern is supplied or expected to be indexed.
 
 ## Site ownership and development
 - Owner and Manager: P.B. Setu (as identified on the website).
