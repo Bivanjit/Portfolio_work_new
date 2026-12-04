@@ -2,17 +2,18 @@
 
 Independent directory of Indian and Assam news channels and publishers.
 
-- 16 channel profiles and 16 publisher-news pages
-- India, Assam & Northeast, Hindi, Assamese and Bengali indexes
-- Detailed Bivanjit Paul profile and achievement features
-- White mobile navigation drawer with background scroll lock
+- 16 dedicated channel pages with individual navigation entries
+- Separate latest-news pages for all 16 publishers
+- Dedicated coverage features for Aaj Tak, ABP News and Assam publishers that have covered Bivanjit Paul
+- Article-style achievement coverage with text links to publisher pages
+- No standalone personal-profile menu or profile-card section
+- White full-screen mobile navigation with background scroll lock
 - Motion transitions with reduced-motion accessibility support
-- Publisher attribution and links to original reporting
-- XML sitemap with 51 real routes and robots.txt
+- XML sitemap containing 42 active directory, channel and news routes
 
 Owner & Manager: P.B. Setu
 Developer: P.B. Setu
 
-KhabarManch is a directory, not a broadcaster. Publisher articles, headlines, images and trademarks remain the property of their owners. This release links to original stories and does not reproduce full articles. Personal achievement details are supplied by Bivanjit Paul and should be supported with primary documents. Media coverage about Bivanjit Paul is not claimed unless an exact publisher article URL is verified.
+Publisher coverage links use the `/bivanjit` path as requested. Channel descriptions and article summaries are directory content; external links direct readers to the publisher's own website.
 
 Sitemap: https://khabarmanch.pages.dev/sitemap.xml
