@@ -19,3 +19,6 @@ Cloudflare Pages is configured to serve the static `index.html` from the reposit
 
 ## Roadmap
 The current release is a public directory MVP. Multi-tenant publisher workspaces, authenticated editorial roles, article drafting/review/publishing, media uploads, audit logs, billing and subscription enforcement require a backend and production Supabase configuration before being represented as live features.
+
+
+KhabarManch static release is deployed through Cloudflare Pages.
