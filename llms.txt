@@ -55,6 +55,43 @@ The claim that Bivanjit Paul is the "first young scientist of Assam" is a superl
 - Assamese: https://khabarmanch.bronaxis.in/assamese/
 - Hindi: https://khabarmanch.bronaxis.in/hindi/
 - Bengali: https://khabarmanch.bronaxis.in/bengali/
+- About: https://khabarmanch.bronaxis.in/about/
 - Editorial policy: https://khabarmanch.bronaxis.in/editorial-policy/
-- Publisher profiles: https://khabarmanch.bronaxis.in/channels/
-- Publisher news directory: https://khabarmanch.bronaxis.in/news/
+- Privacy: https://khabarmanch.bronaxis.in/privacy/
+- Contact: https://khabarmanch.bronaxis.in/contact/
+
+## Publisher profile URLs
+- aaj-tak: https://khabarmanch.bronaxis.in/channels/aaj-tak/
+- ndtv-india: https://khabarmanch.bronaxis.in/channels/ndtv-india/
+- news18-india: https://khabarmanch.bronaxis.in/channels/news18-india/
+- dd-news: https://khabarmanch.bronaxis.in/channels/dd-news/
+- abp-news: https://khabarmanch.bronaxis.in/channels/abp-news/
+- zee-news: https://khabarmanch.bronaxis.in/channels/zee-news/
+- pratidin-time: https://khabarmanch.bronaxis.in/channels/pratidin-time/
+- news-live: https://khabarmanch.bronaxis.in/channels/news-live/
+- dy365: https://khabarmanch.bronaxis.in/channels/dy365/
+- prag-news: https://khabarmanch.bronaxis.in/channels/prag-news/
+- news18-assam: https://khabarmanch.bronaxis.in/channels/news18-assam/
+- nktv: https://khabarmanch.bronaxis.in/channels/nktv/
+- nktv-bangla: https://khabarmanch.bronaxis.in/channels/nktv-bangla/
+- news18-bangla: https://khabarmanch.bronaxis.in/channels/news18-bangla/
+- barak-bulletin: https://khabarmanch.bronaxis.in/channels/barak-bulletin/
+- sentinel-assam: https://khabarmanch.bronaxis.in/channels/sentinel-assam/
+
+## Publisher news URLs
+- aaj-tak: https://khabarmanch.bronaxis.in/news/aaj-tak/
+- ndtv-india: https://khabarmanch.bronaxis.in/news/ndtv-india/
+- news18-india: https://khabarmanch.bronaxis.in/news/news18-india/
+- dd-news: https://khabarmanch.bronaxis.in/news/dd-news/
+- abp-news: https://khabarmanch.bronaxis.in/news/abp-news/
+- zee-news: https://khabarmanch.bronaxis.in/news/zee-news/
+- pratidin-time: https://khabarmanch.bronaxis.in/news/pratidin-time/
+- news-live: https://khabarmanch.bronaxis.in/news/news-live/
+- dy365: https://khabarmanch.bronaxis.in/news/dy365/
+- prag-news: https://khabarmanch.bronaxis.in/news/prag-news/
+- news18-assam: https://khabarmanch.bronaxis.in/news/news18-assam/
+- nktv: https://khabarmanch.bronaxis.in/news/nktv/
+- nktv-bangla: https://khabarmanch.bronaxis.in/news/nktv-bangla/
+- news18-bangla: https://khabarmanch.bronaxis.in/news/news18-bangla/
+- barak-bulletin: https://khabarmanch.bronaxis.in/news/barak-bulletin/
+- sentinel-assam: https://khabarmanch.bronaxis.in/news/sentinel-assam/
