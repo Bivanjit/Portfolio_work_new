@@ -5,6 +5,6 @@ Independent directory of Indian and Assam news channels and publishers.
 Owner and Manager: P.B. Setu.
 Developer: P.B. Setu.
 
-The directory includes channel profiles, publisher links, regional and language indexes, and a Bivanjit Paul profile feature. External news articles remain on original publisher websites and are credited to the publisher. KhabarManch is not a broadcaster and does not imply endorsement by listed publishers.
+The directory includes 16 individual channel pages, separate publisher news pages, regional and language indexes, and publisher-specific coverage features for Aaj Tak, ABP News and Assam news publishers that have covered Bivanjit Paul. There is no standalone personal-profile menu section. Publisher coverage links use each publisher's `/bivanjit` path. External reporting remains on the original publisher website.
 
 Sitemap: https://khabarmanch.pages.dev/sitemap.xml
